@@ -57,4 +57,4 @@ All models in this repository are created using the following stack:
 - **Rendering:** Eevee.
 
 ## Contacts
--E-mail:eternalpillow.studio@gmail.com
+- E-mail : eternalpillow.studio@gmail.com
