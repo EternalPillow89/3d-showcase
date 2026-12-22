@@ -29,7 +29,7 @@ This repository and all 3D models, renders, and source files within are protecte
 | Tier | Price | Allowed Use |
 |------|-------|-------------|
 | Personal | $ or ₹ x | Personal / non-commercial projects only |
-| Commercial | $ or ₹ 3*x- | Commercial projects, unlimited renders |
+| Commercial | $ or ₹ 3*x | Commercial projects, unlimited renders |
 
 ---
 
