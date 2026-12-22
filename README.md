@@ -28,8 +28,8 @@ This repository and all 3D models, renders, and source files within are protecte
 **Licensing tiers:**
 | Tier | Price | Allowed Use |
 |------|-------|-------------|
-| Personal | $5-₹500 | Personal / non-commercial projects only |
-| Commercial | $10-₹1000 | Commercial projects, unlimited renders |
+| Personal | $ or ₹ x | Personal / non-commercial projects only |
+| Commercial | $ or ₹ 3*x- | Commercial projects, unlimited renders |
 
 ---
 
